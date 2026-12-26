@@ -4,8 +4,7 @@ Ask questions about sales data in natural language. The agent writes SQL, checks
 
 ## Demo
 
-![App screenshot](images/app.png)
-
+![alt text](image.png)
 
 ## Architecture
 
