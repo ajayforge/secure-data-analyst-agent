@@ -1,0 +1,9 @@
+mysql-connector-python
+python-dotenv
+groq
+sqlglot
+langgraph
+fastapi
+uvicorn
+streamlit
+requests
