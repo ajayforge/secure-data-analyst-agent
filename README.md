@@ -2,6 +2,11 @@
 
 Ask questions about sales data in natural language. The agent writes SQL, checks it, runs it on MySQL and explains the result.
 
+## Demo
+
+![App screenshot](images/app.png)
+
+
 ## Architecture
 
 ```mermaid
