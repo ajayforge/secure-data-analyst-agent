@@ -2,10 +2,6 @@
 
 Ask questions about sales data in natural language. The agent writes SQL, checks it, runs it on MySQL and explains the result.
 
-## Demo
-
-![App screenshot](images/app.png)
-
 ## Architecture
 
 ```mermaid
@@ -84,5 +80,13 @@ python -m streamlit run ui/app.py
 ```
 
 ## Example
-**Question:** What is the total sales for Electronics?
+**Question:** What is the total sales for Electronics?  
 **Answer:** 1400.00
+
+## Tests
+The tests check that the security check blocks unsafe queries.
+
+```bash
+pip install pytest
+python -m pytest
+```
