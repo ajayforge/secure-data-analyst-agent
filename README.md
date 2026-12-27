@@ -18,6 +18,11 @@ pip install -r requirements.txt
 python -m streamlit run upload_app.py
 ```
 
+## Accuracy check
+In a manual test of the CSV version, all 20 questions were answered correctly on a 15-row sample sales dataset.
+The questions covered totals, averages, grouping, filtering and sorting.
+This is a small, single-table test. Joins, ambiguous questions and large datasets were not tested.
+
 ## MySQL Version
 This version runs locally with FastAPI, LangGraph and a read-only MySQL user.
 
