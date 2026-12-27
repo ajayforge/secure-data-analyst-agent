@@ -21,7 +21,8 @@ def make_sql(question, columns):
             {"role": "system", "content": (
                 "Write one SQLite SELECT query on a table named data "
                 f"with columns {columns}. Double-quote column names. "
-                "Return only SQL, no markdown."
+                "Return only SQL, no markdown. If the columns cannot "
+                "answer the question, return only NOT_POSSIBLE."
             )},
             {"role": "user", "content": question},
         ],
@@ -71,7 +72,9 @@ if file:
     if st.button("Ask") and question:
         try:
             sql = make_sql(question, list(df.columns))
-            if not is_safe(sql):
+            if sql == "NOT_POSSIBLE":
+                st.warning("Your file doesn't have the data to answer that.")
+            elif not is_safe(sql):
                 st.error("That query isn't allowed. Try another question.")
             else:
                 result = run_sql(df, sql)
